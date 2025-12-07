@@ -1,4 +1,4 @@
-package heroquest;
+package modplayer.synth;
 
 /**
  * Générateur de formes d'onde style Amiga Paula chip.

@@ -1,4 +1,4 @@
-package heroquest;
+package modplayer.synth;
 
 /**
  * Canal audio émulant un canal du chip Paula de l'Amiga.

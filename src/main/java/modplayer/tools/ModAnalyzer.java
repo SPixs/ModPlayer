@@ -1,4 +1,4 @@
-package heroquest;
+package modplayer.tools;
 
 import java.io.*;
 import java.nio.file.*;

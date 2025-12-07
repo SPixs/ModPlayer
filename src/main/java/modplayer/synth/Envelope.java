@@ -1,4 +1,4 @@
-package heroquest;
+package modplayer.synth;
 
 /**
  * Enveloppe ADSR (Attack, Decay, Sustain, Release).

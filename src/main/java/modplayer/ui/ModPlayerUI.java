@@ -1,4 +1,6 @@
-package heroquest;
+package modplayer.ui;
+
+import modplayer.core.ModPlayer;
 
 import javax.sound.sampled.*;
 import javax.swing.*;

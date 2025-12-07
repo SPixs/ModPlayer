@@ -1,4 +1,4 @@
-package heroquest;
+package modplayer.synth;
 
 import javax.sound.sampled.*;
 import java.io.*;

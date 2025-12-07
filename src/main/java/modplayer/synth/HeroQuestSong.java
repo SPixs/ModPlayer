@@ -1,8 +1,8 @@
-package heroquest;
+package modplayer.synth;
 
-import heroquest.Tracker.Instrument;
-import heroquest.Tracker.Note;
-import heroquest.Tracker.Pattern;
+import modplayer.synth.Tracker.Instrument;
+import modplayer.synth.Tracker.Note;
+import modplayer.synth.Tracker.Pattern;
 
 /**
  * Recrée la musique iconique de Hero Quest (Amiga, 1991).

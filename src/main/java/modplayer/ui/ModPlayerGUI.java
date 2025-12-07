@@ -1,4 +1,6 @@
-package heroquest;
+package modplayer.ui;
+
+import modplayer.core.ModPlayer;
 
 import javax.swing.*;
 import javax.swing.filechooser.FileNameExtensionFilter;

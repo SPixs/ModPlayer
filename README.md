@@ -1,82 +1,131 @@
-# MOD Player
+```
+    __  _______  ____     ____  __    _____  ____________
+   /  |/  / __ \/ __ \   / __ \/ /   /   \ \/ / ____/ __ \
+  / /|_/ / / / / / / /  / /_/ / /   / /| |\  / __/ / /_/ /
+ / /  / / /_/ / /_/ /  / ____/ /___/ ___ |/ / /___/ _, _/
+/_/  /_/\____/_____/  /_/   /_____/_/  |_/_/_____/_/ |_|
 
-A Java-based Amiga MOD file player with a retro-inspired visual interface.
+         ____________________________________________
+        |  ________________________________________  |
+        | |                                        | |
+        | |  ProTracker Compatible MOD Player      | |
+        | |  Written in Java - No Dependencies     | |
+        | |________________________________________| |
+        |____________________________________________|
+```
 
 ![Screenshot](snapshot.png)
 
-## Features
+```
+ _______________________________________________________________
+|                                                               |
+|   F E A T U R E S                                             |
+|_______________________________________________________________|
+```
 
-- **MOD Playback**: Supports ProTracker (31-sample) and Soundtracker (15-sample) formats
-- **Drag & Drop**: Simply drop MOD files onto the window to play them
-- **Per-channel oscilloscopes**: Real-time waveform display for each of the 4 MOD channels
-- **Spectrum analyzer**: Real FFT with Hann window and logarithmic frequency mapping
-- **VU meters**: RMS-based dB measurement with copper bar effects
-- **Boing Ball**: Animated Amiga-style bouncing ball with shadow
-- **Low latency**: 512 sample buffer (~11.6ms latency)
-- **60 FPS rendering**: Double-buffered graphics with BufferStrategy
+```
+  [X] MOD Playback ......... ProTracker (31-sample) & Soundtracker (15-sample)
+  [X] Drag & Drop .......... Drop MOD files onto the window to play
+  [X] 4-Channel Scopes ..... Real-time waveform per voice
+  [X] Spectrum Analyzer .... Real FFT with Hann window
+  [X] VU Meters ............ RMS-based dB with copper bar fx
+  [X] Boing Ball ........... Animated Amiga-style with shadow
+  [X] Low Latency .......... 512 samples buffer (~11.6ms)
+  [X] 60 FPS Rendering ..... Double-buffered BufferStrategy
+```
 
-## Supported Effects
+```
+ _______________________________________________________________
+|                                                               |
+|   S U P P O R T E D   E F F E C T S                           |
+|_______________________________________________________________|
 
-| Effect | Description |
-|--------|-------------|
-| 0xy | Arpeggio |
-| 1xx | Portamento up |
-| 2xx | Portamento down |
-| 3xx | Tone portamento |
-| 4xy | Vibrato |
-| 5xy | Tone portamento + volume slide |
-| 6xy | Vibrato + volume slide |
-| 9xx | Sample offset |
-| Axy | Volume slide |
-| Bxx | Position jump |
-| Cxx | Set volume |
-| Dxx | Pattern break |
-| E6x | Pattern loop |
-| E9x | Retrigger note |
-| EEx | Pattern delay |
-| Fxx | Set speed/tempo |
+  Cmd  Effect                    Cmd  Effect
+  ---  ----------------------    ---  ----------------------
+  0xy  Arpeggio                  Axy  Volume slide
+  1xx  Portamento up             Bxx  Position jump
+  2xx  Portamento down           Cxx  Set volume
+  3xx  Tone portamento           Dxx  Pattern break
+  4xy  Vibrato                   E6x  Pattern loop
+  5xy  Porta + vol slide         E9x  Retrigger note
+  6xy  Vibrato + vol slide       EEx  Pattern delay
+  9xx  Sample offset             Fxx  Set speed/tempo
+```
 
-## Build
+```
+ _______________________________________________________________
+|                                                               |
+|   B U I L D                                                   |
+|_______________________________________________________________|
+```
 
 ```bash
-# Compile
+# Compile all sources
 javac -d build src/main/java/modplayer/**/*.java
 
-# Create JAR
+# Create executable JAR
 jar cfm ModPlayer.jar MANIFEST.MF -C build .
 ```
 
-## Usage
+```
+ _______________________________________________________________
+|                                                               |
+|   U S A G E                                                   |
+|_______________________________________________________________|
+```
 
 ```bash
-# Run with a MOD file
+# Launch with a MOD file
 java -jar ModPlayer.jar [file.mod]
 
-# Or double-click the JAR and use drag & drop
+# Or double-click JAR and drag & drop files
 ```
 
-**Arguments:**
-- `file.mod` - Optional path to a MOD file to load on startup
-
-**Controls:**
-- Drag window to move (borderless window)
-- Drop MOD files to load and play
-
-## Project Structure
-
 ```
-src/main/java/modplayer/
-├── core/       # MOD player engine
-├── ui/         # GUI components
-├── synth/      # Synthesizer classes
-└── tools/      # Analysis tools
+  Arguments:
+    file.mod        Optional MOD file to load on startup
+
+  Controls:
+    Mouse drag      Move window (borderless)
+    File drop       Load and play MOD file
 ```
 
-## Requirements
+```
+ _______________________________________________________________
+|                                                               |
+|   P R O J E C T   S T R U C T U R E                           |
+|_______________________________________________________________|
 
-- Java 11 or higher
-- No external dependencies
+  src/main/java/modplayer/
+         |
+         +-- core/    MOD player engine
+         +-- ui/      GUI components
+         +-- synth/   Synthesizer classes
+         +-- tools/   Analysis tools
+```
 
-## License
+```
+ _______________________________________________________________
+|                                                               |
+|   R E Q U I R E M E N T S                                     |
+|_______________________________________________________________|
 
-MIT
+  - Java 11 or higher
+  - No external dependencies
+```
+
+```
+ _______________________________________________________________
+|                                                               |
+|   L I C E N S E                                               |
+|_______________________________________________________________|
+
+  MIT License - Do what you want with it!
+
+         _____
+        /     \        "Amiga Forever"
+       | () () |
+        \  ^  /
+         |||||
+         |||||
+```

@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.jar
+*.class
+
+# Audio files
+*.wav
+*.mod
+*.MOD
+
+# Mod collections
+best_mods/
+modarchive_2007_official_snapshot_120000_modules/
+mod_ml/
+
+# IDE
+.idea/
+*.iml
+.gradle/
+
+# OS
+.DS_Store

@@ -78,6 +78,9 @@ jar cfm ModPlayer.jar MANIFEST.MF -C build .
 # Launch with a MOD file
 java -jar ModPlayer.jar [file.mod]
 
+# Play one of the included MOD files
+java -jar ModPlayer.jar mods/space_debris.mod
+
 # Or double-click JAR and drag & drop files
 ```
 
@@ -88,6 +91,19 @@ java -jar ModPlayer.jar [file.mod]
   Controls:
     Mouse drag      Move window (borderless)
     File drop       Load and play MOD file
+```
+
+```
+ _______________________________________________________________
+|                                                               |
+|   S A M P L E   M O D   F I L E S                             |
+|_______________________________________________________________|
+
+  The mods/ folder contains a selection of classic MOD files
+  for testing. These are public domain tracker modules from
+  the Amiga demoscene era.
+
+  Try:  java -jar ModPlayer.jar mods/space_debris.mod
 ```
 
 ```

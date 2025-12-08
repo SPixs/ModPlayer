@@ -5,13 +5,11 @@ build/
 
 # Audio files
 *.wav
-*.mod
-*.MOD
 
-# Mod collections
-best_mods/
+# Mod collections (large)
 modarchive_2007_official_snapshot_120000_modules/
 mod_ml/
+samples/
 
 # IDE
 .idea/

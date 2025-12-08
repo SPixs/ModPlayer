@@ -14,6 +14,8 @@
         |____________________________________________|
 ```
 
+[![Video Demo](https://img.youtube.com/vi/OUO8SXJbGDs/maxresdefault.jpg)](https://www.youtube.com/watch?v=OUO8SXJbGDs)
+
 ![Screenshot](snapshot.png)
 
 ```
